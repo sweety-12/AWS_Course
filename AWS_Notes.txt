@@ -1,0 +1,104 @@
+Concepts to be learned from this course:
+
+1. Website Deployment
+2. DNS, Custom Domain
+3. Scaling
+4. Global Deployment
+5. CDN
+6. Load Balancing
+7. Firewall Rules
+8. Networking, IPs, Ports, Subnets, IG, Routing
+9. IAC
+10. Manage Containers
+11. Deploy full stack webapp
+12. ETC
+13. SSL/TLS Working
+
+journey after website development, is entirely will be told here in this course
+
+
+
+LECTURE 1 : VIRTUALIZATION
+
+
+1. What is virtualization?
+2. What is cloud computing
+3. What is AWS
+4. Working with AWS Services
+   -> AWS Setup Lab
+   -> AWS Services like EC2, S3, RDS, VPS
+   -> Route53 and so on.
+
+
+1. Why do we need virtual machines?
+ans -> let's say we have made any application that is to be run in both windows and linux, now this applicaiton works fine on window
+       but how does to run in linux, here either we can buy a new machine and set up the application for linux
+       else we can use virtualization, we cna set up virtual machine over window.
+       this can be done with many operating systems, 
+       
+       ** multiple type ke operating system using virtualization set up kr sakte h
+       
+       ex: |MacOS| --- virtualization ---- |Window| 
+           |Linux| ---- virtualization --- |Windows|
+            
+
+Now how do we set up virtual machines?
+-> Virtualization ka jo layer hai usko set up kese krte h, vo jo layer hai uska naam Hypervisor hai
+
+Hypervisor -> It is a software that creates and runs virtual machines(VMs)
+
+
+
+Q) How hypervisor works?
+  -> Virtual Box share hardware resources from Host OS
+  -> Separate set of virtual CPU, RAM, Storage etc
+  -> VMs are fully isolated(independent of hosted OS(local))
+
+
+  Diagram :
+                           ------------------ (2GB RAM, 20 GB HDD) Virtual machine 1 (Linux)
+                          |                    (Now these virtual machines will not work without OS, Here we can set up any OS like Linux)
+                          |
+  Our Machine -------------(Hypervisor)
+  (8GB RAM, 100 GM HDD)      (one i have used in college is Oracle ka virtual Box)
+                          |
+                          |
+                           ------------------- (2GB RAM, 10 GB HDD) Virtual machine 2(Mac OS)
+
+
+
+Benefits of VMs
+1. We don't need new resources to use different OS
+2. No risk of any issues with your primary OS
+3. Testing any app on different OS
+
+
+
+Types of virtualizations
+1. Type 1(Bare matel).          2. Type2(hosted)
+
+2. Type 2(Hosted) : Abhi tk jo hmne padha that was type 2 hosted Hypervisor. Jo hmne apne local machine pe virtualization krke dusre operating system ko set up kiya. 
+
+IMP:
+Bare Matel : Is type ke hypervisor directly hardware pe set up/install hote h and or yehi ka kaam hota hai, alag alag virtual machines banana resource share krke
+            it has already set up operating system in this and shares the resources with others
+            EX: Used by cloud providers -> aws, gcp these are Bare matel, jinme already operating system set up rehta hai, 
+            or inke pas bahut sara resources bhi hota hai, or as a user agar hm aws server ke kuch kharidte hai, 
+            to vo apna resource share krte h.
+
+
+Virtualization use case:
+1. Cheap
+2. Reduces
+   -> Workload
+   -> Space
+   -> Energy
+3. Easy backup using snapshot
+4. Easy recovery
+
+
+
+LECTURE 2:  CLOUD COMPUTING
+
+
+
