@@ -166,8 +166,79 @@ ex: Vercel & Render: Modern developer-favorite PaaS platforms used heavily today
 
 
 Software as a Service(Saas):
-Saas Provides you with a complete product that is run and managed by the service provider. In most cases, people referring to Saas are referring to end-user applications(such as web based email). With a Saas offering, you don't have to think about how the service is maintained or how the underlying infrastructure is managed. you only need to think about how you will use the particular software 
+Saas Provides you with a complete product that is run and managed by the service provider. In most cases, people referring to Saas are referring to end-user applications(such as web based email). With a Saas offering, you don't have to think about how the service is maintained or how the underlying infrastructure is managed. you only need to think about how you will use the particular software.
+
+Different Types of Cloud Deployment:
+1. Public Cloud. -> A shared cloud environment where multiple users can access services over the internet, like AWS or Azure.
+2. Private Cloud.  -> A dedicated cloud environment for one organization, offering more control and privacy.
+3. Hybrid Cloud -> A mix of public and private clouds, allowing data and applications to move between them for flexibility.
 
 
 
+FEW FEATURES COMMONLY OFFERED BY CLOUD PROVIDERS:
+1. COMPUTE SERVICES
+2. STORAGE SERVICES
+3. DATABSE SERVICES
+4. NETWORKING SERVICES
+5. CONTAINER SERVICES
+6. MACHINE LEARNING SERVICES
+7. IDENTITY AND ACCESS MANAGEMENT (IAM)
+8. MONITORING AND LOGGING
+9. CONTENT DELIVERY NETWORK(CDN)
+10. SECURITY AND COMPLIANCE TOOLS
+11. DATA ANALUTICS SERVICES
+12. API MANAGEMENT
+
+
+------------------------------------ AWS-----------------
+LECTURE 3: OVERVIEW OF AWS.  
+
+----------- AWS IAM SERVICE-------
+
+ASW IAM -> AWS Identity & Access Management
+IAM is a service that helps you securely control access to AWS resources. It allows you to manage users, roles, and permissions to define who can access what within your AWS environment.
+
+-> Free Service: IAM is offered at no additional cost
+-> Global Service : Means if i have created a user for india location, that account can also be used in other region.
+-> Root account created by default, shouldn't be used or shared
+
+-------------------------------------------------------------------
+Create Users: You can create individual user account for people who need to access you your resources.
+
+Assign Permissions: You can assign specific permissions to users, groups, or roles to control what actions they can perform on AWS services.
+
+Create Groups: You can group users together and assign permissions to the group, making management easier for multiple users. (means if i want to give some kind of permission to entire team or group, i can give to all at once)
+
+Create Roles: You can create roles to assign temporary permissions to AWS services or users, especially useful for securely managing permissions across different AWS resources.
+
+Define Policies: You can create and attach custom policies to define fine-grained permissions for controlling access to AWS resources.
+
+Manage Federated Access: IAM allows integrating with external identity
+providers (like Active Directory) for centralized management of user
+access across AWS.
+
+---------------------------------- MFA ------------------------------
+MFA (Multi-Factor Authentication) is an extra layer of
+security that requires users to provide two or more
+forms of verification, like a password and a code from
+their phone, to access their accounts.
+-----------------------------------------------------------------------
+
+
+Ways of Accessing AWS
+1. The AWS Management console provides a graphical, web- based approach
+2. The AWS CLI provides a command-line, scripting approach.
+3. AWS SDKs and APIs offer programmatic, code-based access, allowing users to integrate AWS directly into their applications.
+
+
+-------------------------- AWS IAM Best Practices--------------------------------------
+-> Avoid using root account except of account setup.
+-> Add user to a group and assign permission to group
+-> Use password policy or MFA
+-> Never share ACCESS KEYS or Password
+-> Audit the permission using IAM credential report
+----------------------------------------------------------------------------------------
+
+
+----------------------------- AWS EC2 Service-----------------------------------
 
